@@ -1,0 +1,166 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+.container {
+    min-height: 100vh;
+    padding: 50px;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    gap: 15px;
+}
+
+header {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    align-items: center;
+}
+
+.row-banner {
+    background-color: lightgoldenrodyellow;
+    padding: 10px;
+    border-radius: 15px;
+    text-align: left;
+}
+
+.row-banner h1 {
+    margin-bottom: 8px;
+}
+
+.row-banner nav ul {
+    display: flex;
+    list-style-type: none;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.row-banner nav a {
+    display: block;
+    padding: 10px;
+    background-color: lightblue;
+    border-radius: 15px;
+    text-decoration: none;
+    font-weight: bold;
+    color: #333;
+}
+
+.row-banner nav a:hover,
+.row-banner nav a:focus {
+    background-color: lightcyan;
+}
+
+main {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    padding: 10px;
+    border-radius: 15px;
+    text-align: left;
+}
+
+h2,
+p {
+    margin-bottom: 10px;
+}
+
+img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    padding: 25px;
+    border-radius: 15px;
+}
+
+.left-col {
+    background-color: aquamarine;
+    padding: 10px;
+    border-radius: 15px;
+}
+
+.middle-col {
+    background-color: lightgreen;
+    padding: 10px;
+    border-radius: 15px;
+}
+
+.right-col {
+    background-color: peachpuff;
+    padding: 10px;
+    border-radius: 15px;
+}
+
+.row-footer {
+    background-color: lightsteelblue;
+    padding: 10px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+/* Tablet layout */
+@media (max-width: 768px) {
+    .container {
+        padding: 30px;
+    }
+
+    header {
+        grid-template-columns: 1fr;
+    }
+
+    main {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .row-banner nav ul {
+        flex-wrap: wrap;
+    }
+}
+
+/* Mobile layout */
+@media (max-width: 480px) {
+    .container {
+        padding: 15px;
+    }
+
+    header,
+    main {
+        grid-template-columns: 1fr;
+    }
+
+    .row-banner {
+        padding: 20px;
+    }
+
+    .row-banner h1 {
+        font-size: 24px;
+    }
+
+    .row-banner p {
+        font-size: 14px;
+    }
+
+    .row-banner nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .row-banner nav a {
+        width: 160px;
+        text-align: center;
+    }
+}
